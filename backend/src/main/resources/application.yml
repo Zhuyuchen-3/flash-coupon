@@ -1,0 +1,28 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: flash-coupon-backend
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3307/flash_coupon?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: root_password
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: admin123
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true # 自动把下划线字段(user_id)映射到驼峰(userId)
+    #log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 开发阶段在控制台打印SQL，方便调试
